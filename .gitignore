@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Production builds
+dist/
+.eslintcache
+
+# Logs
+logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env*
+
+# Build outputs
+/build
+/out-tsc
+
+# Quasar
+/.quasar
+
+# Temporary folders
+tmp/
+temp/
+
+# Coverage
+coverage/
+*.info
+
+# Typescript
+*.tsbuildinfo
