@@ -2,5 +2,6 @@ packages:
   # all packages in subdirs of packages/ and components/
   - 'back-end/**'
   - 'front-end/**'
+  - 'code-create/**'
   # exclude packages that are inside test directories
   - '!**/test/**'
